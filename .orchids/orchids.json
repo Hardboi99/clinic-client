@@ -1,0 +1,7 @@
+{
+  "projectId": "d2ddd91e-dd95-4452-98db-085e7643ae20",
+  "createdAt": 1767089208274,
+  "startupCommands": [
+    "cd clinic/naman && python -m http.server 8080"
+  ]
+}
