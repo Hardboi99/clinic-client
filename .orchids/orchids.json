@@ -2,6 +2,6 @@
   "projectId": "f84ffb5b-b13b-4ec2-a73c-75165d3e1ff0",
   "createdAt": 1767268226496,
   "startupCommands": [
-    "http-server \"new clinic/clinic/naman\" -p 3000 -c-1"
+    "cd app && npm run dev -- -p 3000"
   ]
 }
