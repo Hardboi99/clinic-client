@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MedCalc Pro
 
-## Getting Started
+MedCalc Pro is a modern clinic-friendly web application designed to help doctors, clinics, and medical staff generate professional medicine schedules quickly and easily. It is especially useful for preparing treatment plans, dosage schedules, and printable prescription-style reports for patients.
 
-First, run the development server:
+## What this project is used for
+
+This app is mainly used to:
+
+- Enter patient and clinic/doctor details
+- Select the treatment start date
+- Choose treatment days for a schedule
+- Add medicine quantities for common categories such as Cold/Fever, Gases, Acidity, and Cough
+- Add a custom medicine category if needed
+- Generate a printable schedule table with dosing information
+- Support multiple languages and a dark/light theme
+
+In simple terms, this project helps a clinic create a structured medicine schedule in a few clicks instead of writing it manually.
+
+## Main features
+
+- Patient information form
+- Clinic/doctor name input
+- Start date selection
+- Day-by-day treatment schedule generation
+- Optional Mor-Eve cycle support
+- Custom medicine category input
+- Multi-language interface (English, Hindi, Marathi)
+- Light and dark theme toggle
+- Printable result view
+- Responsive layout for desktop and mobile
+
+## Tech stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Font Awesome icons
+- Vanilla JavaScript logic for schedule generation
+
+## Project structure
+
+- app/page.tsx: main landing page UI
+- app/layout.tsx: app layout and metadata
+- app/globals.css: global styling and theme variables
+- public/app.js: main interactive logic for generating schedules, handling translations, theme switching, and printing
+- package.json: project scripts and dependencies
+
+## How it works
+
+1. The user enters patient and clinic details.
+2. The user selects a start date and treatment days.
+3. The user chooses medicine quantities for the available categories.
+4. The app generates a schedule table based on the selected information.
+5. The result can be viewed and printed as a report.
+
+## Installation
+
+Make sure you have Node.js installed on your machine.
+
+Run the following commands in the project folder:
+
+```bash
+npm install
+```
+
+## Run locally
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Build for production
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Start production build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Notes
 
-## Deploy on Vercel
+- This is a front-end web application.
+- It does not currently connect to a database or backend server.
+- All schedule generation happens on the client side in the browser.
+- The app is intended for quick use and printing, not for storing patient records permanently.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Future improvement ideas
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Save schedules to PDF directly
+- Add login and clinic account management
+- Connect to a real backend/database
+- Export schedules as CSV or JSON
+- Add more medicine categories and customization options
+
+## Author
+
+This project is a clinic scheduling and medicine planning web app built for practical everyday use.
